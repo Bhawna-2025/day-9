@@ -1,6 +1,8 @@
 const express=require("express")
 const NoteModel=require("./models/note.model")
+const cors= require("cors")
 const app =express()
+app.use(cors())
 app.use(express.json())
 /*post api */
 app.post("/api/notes",async(req,res)=>{
