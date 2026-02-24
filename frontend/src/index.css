@@ -21,8 +21,15 @@ html{
 }
 .notes{
   display: flex;
+  flex-wrap: nowrap;
   gap:1rem;
   padding-block: 1rem;
   padding-inline: 3rem;
-  flex-wrap: nowrap;
+}
+
+.note-create-form{
+  display: flex;
+  gap: 1rem;
+  padding-inline: 3rem;
+  padding-block: 1rem;
 }
